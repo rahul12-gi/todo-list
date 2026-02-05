@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+input {
+    padding: 8px;
+}
+
+button {
+    padding: 8px;
+    margin-left: 5px;
+}
+
+li {
+    margin: 10px;
+}
+ul {
+    list-style-position: inside;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin: 8px 0;
+}
